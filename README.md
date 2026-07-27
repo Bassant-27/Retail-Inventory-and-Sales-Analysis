@@ -46,21 +46,17 @@ Built a scalable Power BI model integrating sales, purchases, inventory snapshot
   Top Category: Distilled Beverages
   
   Top Vendor: DIAGEO NORTH AMERICA INC
-## Dashboard Pages
-  Overview
-  
-  Sales Performance
-  
-  Purchases & Vendors
-  
-  Inventory & Profitability
 
 ## Dashboard Preview
 
-/dashboard-images/overview.png
+### Performance Overview
+![Executive Overview](dashboard-images/Performance-Overview.png)
 
-/dashboard-images/sales-performance.png
+### Sales Performance
+![Sales Performance](dashboard-images/Sales-Analysis.png)
 
-/dashboard-images/purchases-vendors.png
+### Purchases & Vendors
+![Purchases & Vendors](dashboard-images/Purchases-Analysis.png)
 
-/dashboard-images/inventory-profitability.png
+### Inventory & Profitability
+![Inventory & Profitability](dashboard-images/inventory-Analysis.png)
