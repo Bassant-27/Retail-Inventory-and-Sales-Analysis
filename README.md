@@ -54,3 +54,10 @@ Built a scalable Power BI model integrating sales, purchases, inventory snapshot
   Purchases & Vendors
   
   Inventory & Profitability
+
+## Dashboard Preview
+
+/dashboard-images/overview.png
+/dashboard-images/sales-performance.png
+/dashboard-images/purchases-vendors.png
+/dashboard-images/inventory-profitability.png
